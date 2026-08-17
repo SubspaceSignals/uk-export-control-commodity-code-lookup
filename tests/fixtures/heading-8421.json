@@ -1,0 +1,3089 @@
+{
+  "data": {
+    "id": "48083",
+    "type": "heading",
+    "attributes": {
+      "goods_nomenclature_item_id": "8421000000",
+      "description": "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus, for liquids or gases",
+      "bti_url": "https://www.gov.uk/guidance/check-what-youll-need-to-get-a-legally-binding-decision-on-a-commodity-code",
+      "formatted_description": "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus, for liquids or gases",
+      "description_plain": "Centrifuges, including centrifugal dryers; filtering or purifying machinery and apparatus, for liquids or gases",
+      "validity_start_date": "1972-01-01T00:00:00.000Z",
+      "validity_end_date": null,
+      "declarable": false
+    },
+    "relationships": {
+      "footnotes": {
+        "data": [
+          {
+            "id": "TN207",
+            "type": "footnote"
+          },
+          {
+            "id": "TN211",
+            "type": "footnote"
+          },
+          {
+            "id": "TN701",
+            "type": "footnote"
+          },
+          {
+            "id": "TN702",
+            "type": "footnote"
+          }
+        ]
+      },
+      "section": {
+        "data": {
+          "id": "16",
+          "type": "section"
+        }
+      },
+      "chapter": {
+        "data": {
+          "id": "47571",
+          "type": "chapter"
+        }
+      },
+      "commodities": {
+        "data": [
+          {
+            "id": "48084",
+            "type": "commodity"
+          },
+          {
+            "id": "48085",
+            "type": "commodity"
+          },
+          {
+            "id": "48086",
+            "type": "commodity"
+          },
+          {
+            "id": "48087",
+            "type": "commodity"
+          },
+          {
+            "id": "83262",
+            "type": "commodity"
+          },
+          {
+            "id": "86144",
+            "type": "commodity"
+          },
+          {
+            "id": "48092",
+            "type": "commodity"
+          },
+          {
+            "id": "48093",
+            "type": "commodity"
+          },
+          {
+            "id": "83245",
+            "type": "commodity"
+          },
+          {
+            "id": "83254",
+            "type": "commodity"
+          },
+          {
+            "id": "48096",
+            "type": "commodity"
+          },
+          {
+            "id": "48097",
+            "type": "commodity"
+          },
+          {
+            "id": "83246",
+            "type": "commodity"
+          },
+          {
+            "id": "83255",
+            "type": "commodity"
+          },
+          {
+            "id": "48100",
+            "type": "commodity"
+          },
+          {
+            "id": "101755",
+            "type": "commodity"
+          },
+          {
+            "id": "101758",
+            "type": "commodity"
+          },
+          {
+            "id": "101760",
+            "type": "commodity"
+          },
+          {
+            "id": "101762",
+            "type": "commodity"
+          },
+          {
+            "id": "48103",
+            "type": "commodity"
+          },
+          {
+            "id": "48104",
+            "type": "commodity"
+          },
+          {
+            "id": "83248",
+            "type": "commodity"
+          },
+          {
+            "id": "83257",
+            "type": "commodity"
+          },
+          {
+            "id": "106957",
+            "type": "commodity"
+          },
+          {
+            "id": "110479",
+            "type": "commodity"
+          },
+          {
+            "id": "110480",
+            "type": "commodity"
+          },
+          {
+            "id": "48107",
+            "type": "commodity"
+          },
+          {
+            "id": "101767",
+            "type": "commodity"
+          },
+          {
+            "id": "101768",
+            "type": "commodity"
+          },
+          {
+            "id": "101769",
+            "type": "commodity"
+          },
+          {
+            "id": "101770",
+            "type": "commodity"
+          },
+          {
+            "id": "101771",
+            "type": "commodity"
+          },
+          {
+            "id": "101772",
+            "type": "commodity"
+          },
+          {
+            "id": "101773",
+            "type": "commodity"
+          },
+          {
+            "id": "101774",
+            "type": "commodity"
+          },
+          {
+            "id": "101775",
+            "type": "commodity"
+          },
+          {
+            "id": "101776",
+            "type": "commodity"
+          },
+          {
+            "id": "101777",
+            "type": "commodity"
+          },
+          {
+            "id": "101778",
+            "type": "commodity"
+          },
+          {
+            "id": "48117",
+            "type": "commodity"
+          },
+          {
+            "id": "48118",
+            "type": "commodity"
+          },
+          {
+            "id": "48119",
+            "type": "commodity"
+          },
+          {
+            "id": "101779",
+            "type": "commodity"
+          },
+          {
+            "id": "101780",
+            "type": "commodity"
+          },
+          {
+            "id": "101782",
+            "type": "commodity"
+          },
+          {
+            "id": "102779",
+            "type": "commodity"
+          },
+          {
+            "id": "101784",
+            "type": "commodity"
+          }
+        ]
+      }
+    }
+  },
+  "included": [
+    {
+      "id": "16",
+      "type": "section",
+      "attributes": {
+        "numeral": "XVI",
+        "title": "Machinery and mechanical appliances; electrical equipment; parts thereof, sound recorders and reproducers, television image and sound recorders and reproducers, and parts and accessories of such articles",
+        "position": 16,
+        "section_note": "1. This section does not cover:\r\n\r\n    a. transmission or conveyor belts or belting, of plastics of Chapter [39](/chapters/39), or of vulcanised rubber (heading [4010](/headings/4010)); or other articles of a kind used in machinery or mechanical or electrical appliances or for other technical uses, of vulcanised rubber other than hard rubber (heading [4016](/headings/4016));\r\n    \r\n    b. articles of leather or of composition leather (heading [4205](/headings/4205)) or of furskin (heading [4303](/headings/4303)), of a kind used in machinery or mechanical appliances or for other technical uses;\r\n    \r\n    c. bobbins, spools, cops, cones, cores, reels or similar supports, of any material (for example, Chapter [39](/chapters/39), [40](/chapters/40), [44](/chapters/44) or [48](/chapters/48) or Section XV);\r\n    \r\n    d. perforated cards for jacquard or similar machines (for example, Chapter [39](/chapters/39) or [48](/chapters/48) or Section XV);\r\n    \r\n    e. transmission or conveyor belts or belting, of textile material (heading [5910](/headings/5910)) or other articles of textile material for technical uses (heading [5911](/headings/5911));\r\n    \r\n    f. precious or semi-precious stones (natural, synthetic or reconstructed) of heading [7102](/headings/7102) to [7104](/headings/7104), or articles wholly of such stones of heading [7116](/headings/7116), except unmounted worked sapphires and diamonds for styli (heading [8522](/headings/8522));\r\n    \r\n    g. parts of general use, as defined in note 2 to Section XV, of base metal (Section XV), or similar goods of plastics (Chapter [39](/chapters/39));\r\n    \r\n    h. drill pipe (heading [7304](/headings/7304));\r\n    \r\n    ij endless belts of metal wire or strip (Section XV);\r\n    \r\n    k. articles of Chapter [82](/chapters/82) or [83](/chapters/83);\r\n    \r\n    l. articles of Section XVII;\r\n    \r\n    m. articles of Chapter [90](/chapters/90);\r\n    \r\n    n. clocks, watches or other articles of Chapter [91](/chapters/91);\r\n    \r\n    o. interchangeable tools of heading [8207](/headings/8207) or brushes of a kind used as parts of machines (heading [9603](/headings/9603)); similar interchangeable tools are to be classified according to the constituent material of their working part (for example, in Chapter [40](/chapters/40), 42, 43, 45 or [59](/chapters/59) or heading [6804](/headings/6804) or [6909](/headings/6909));\r\n    \r\n    p. articles of Chapter [95](/chapters/95); or\r\n    \r\n    q. typewriter or similar ribbons, whether or not on spools or in cartridges (classified according to their constituent material, or in heading [9612](/headings/9612) if inked or otherwise prepared for giving impressions), or monopods, bipods, tripods and similar articles, of heading [9620](/headings/9620).\r\n\r\n2. Subject to note 1 to this section, note 1 to Chapter [84](/chapters/84) and to note 1 to Chapter [85](/chapters/85), parts of machines (not being parts of the articles of heading [8484](/headings/8484), [8544](/headings/8544), [8545](/headings/8545), [8546](/headings/8546) or [8547](/headings/8547)) are to be classified according to the following rules:\r\n\r\n    a. Parts which are goods included in any of the headings of Chapter [84](/chapters/84) or [85](/chapters/85) (other than heading [8409](/headings/8409), [8431](/headings/8431), [8448](/headings/8448), [8466](/headings/8466), [8473](/headings/8473), [8487](/headings/8487), [8503](/headings/8503), [8522](/headings/8522), [8529](/headings/8529), [8538](/headings/8538) and [8548](/headings/8548)) are in all cases to be classified in their respective headings.\r\n    \r\n    b. Other parts, if suitable for use solely or principally with a particular kind of machine, or with a number of machines of the same heading (including a machine of heading [8479](/headings/8479) or [8543](/headings/8543)) are to be classified with the machines of that kind or in heading [8409](/headings/8409), [8431](/headings/8431), [8448](/headings/8448), [8466](/headings/8466), [8473](/headings/8473), [8503](/headings/8503), [8522](/headings/8522), [8529](/headings/8529) or [8538](/headings/8538) as appropriate. However, parts which are equally suitable for use principally with the goods of heading [8517](/headings/8517) and [8525](/headings/8525) to [8528](/headings/8528) are to be classified in heading [8517](/headings/8517), and parts which are suitable for use solely or principally with the goods of heading [8524](/headings/8524) are to be classified in heading [8529](/headings/8529);\r\n    \r\n    c. All other parts are to be classified in heading [8409](/headings/8409), [8431](/headings/8431), [8448](/headings/8448), [8466](/headings/8466), [8473](/headings/8473), [8503](/headings/8503), [8522](/headings/8522), [8529](/headings/8529) or [8538](/headings/8538) as appropriate or, failing that, in heading [8487](/headings/8487) or [8548](/headings/8548).\r\n\r\n3. Unless the context otherwise requires, composite machines consisting of two or more machines fitted together to form a whole and other machines designed for the purpose of performing two or more complementary or alternative functions are to be classified as if consisting only of that component or as being that machine which performs the principal function.\r\n\r\n4. Where a machine (including a combination of machines) consists of individual components (whether separate or interconnected by piping, by transmission devices, by electric cables or by other devices) intended to contribute together to a clearly defined function covered by one of the headings in Chapter [84](/chapters/84) or [85](/chapters/85), then the whole falls to be classified in the heading appropriate to that function.\r\n\r\n5. For the purposes of these notes, the expression ‘machine’ means any machine, machinery, plant, equipment, apparatus or appliance cited in the headings of Chapter [84](/chapters/84) or [85](/chapters/85).\r\n\r\n6. \r\n   - (A) Throughout the Nomenclature, the expression “electrical and electronic waste and scrap” means electrical and electronic assemblies, printed circuit boards, and electrical or electronic articles that :\r\n\r\n      - (i) have been rendered unusable for their original purposes by breakage, cutting-up or other processes or are economically unsuitable for repair, refurbishment or renovation to render them fit for their original purposes; and \r\n\r\n      - (ii) are packaged or shipped in a manner not intended to protect individual articles from damage during transportation, loading and unloading operations \r\n\r\n    - (B) Mixed consignments of “electrical and electronic waste and scrap” and other waste and scrap are to be classified in heading [8549](/headings/8549). \r\n\r\n    - (C) This Section does not cover municipal waste, as defined in Note 4 to Chapter [38](/chapters/38). \r\n\r\n\r\n## Additional section notes\r\n\r\n1. Tools necessary for the assembly or maintenance of machines are to be classified with those machines if imported with them. Interchangeable tools imported with machines are also to be classified therewith if they form part of the normal equipment of the machines and are normally sold with them.\r\n\r\n2. The provisions of general rule of interpretation 2(a) are also applicable, at the request of the declarant and subject to conditions stipulated by the Customs authorities, to machines imported in split consignments.\r\n"
+      }
+    },
+    {
+      "id": "47571",
+      "type": "chapter",
+      "attributes": {
+        "goods_nomenclature_item_id": "8400000000",
+        "description": "NUCLEAR REACTORS, BOILERS, MACHINERY AND MECHANICAL APPLIANCES; PARTS THEREOF",
+        "formatted_description": "Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",
+        "chapter_note": "1. This chapter does not cover:\r\n\r\n    a. millstones, grindstones or other articles of Chapter [68](/chapters/68);\r\n    \r\n    b. machinery or appliances (for example, pumps) of ceramic material and ceramic parts of machinery or appliances of any material (Chapter [69](/chapters/69));\r\n    \r\n    c. laboratory glassware (heading [7017](/headings/7017)); machinery, appliances or other articles for technical uses or parts thereof, of glass (heading [7019](/headings/7019) or [7020](/headings/7020));\r\n    \r\n    d. articles of heading [7321](/headings/7321) or [7322](/headings/7322) or similar articles of other base metals (Chapter [74](/chapters/74) to Chapter [76](/chapters/76) or Chapter [78](/chapters/78) to Chapter [81](/chapters/81));\r\n    \r\n    e. vacuum cleaners of heading [8508](/headings/8508);\r\n    \r\n    f. electromechanical domestic appliances of heading [8509](/headings/8509); digital cameras of heading [8525](/headings/8525); or\r\n    \r\n    g. radiators for the articles of Section XVII; or\r\n    \r\n    h. hand-operated mechanical floor sweepers, not motorised (heading [9603](/headings/9603)).\r\n\r\n2. Subject to the operation of note 3 to Section XVI and subject to note 11 to this chapter, a machine or appliance which answers to a description in one or more of the heading [8401](/headings/8401) to [8424](/headings/8424), or heading [8486](/headings/8486) and at the same time to a description in one or more of the heading [8425](/headings/8425) to [8480](/headings/8480) is to be classified under the appropriate heading of the former group or under heading [8486](/headings/8486), as the case may be, and not the latter group.\r\n\r\n    - (A) Heading [8419](/headings/8419) does not, however, cover:\r\n\r\n        - i. germination plant, incubators or brooders (heading [8436](/headings/8436));\r\n\r\n        - ii. grain dampening machines (heading [8437](/headings/8437));\r\n\r\n        - iii. diffusing apparatus for sugar juice extraction (heading [8438](/headings/8438));\r\n\r\n        - iv. machinery for the heat treatment of textile yarns, fabrics or made-up textile articles (heading [8451](/headings/8451)); or\r\n\r\n        - v. machinery, plant or laboratory equipment, designed for a mechanical operation, in which a change of temperature, even if necessary, is subsidiary.\r\n\r\n    - (B) Heading [8422](/headings/8422) does not cover:\r\n\r\n      - i. sewing machines for closing bags or similar containers (heading [8452](/headings/8452)); or\r\n\r\n      - ii. office machinery of heading [8472](/headings/8472).\r\n\r\n    - (C) Heading [8424](/headings/8424) does not cover:\r\n\r\n      - i. ink-jet printing machines (heading [8443](/headings/8443)); or\r\n\r\n      - ii. water-jet cutting machines (heading [8456](/headings/8456)).\r\n\r\n\r\n3. A machine tool for working any material which answers to a description in heading [8456](/headings/8456) and at the same time to a description in heading [8457](/headings/8457), [8458](/headings/8458), [8459](/headings/8459), [8460](/headings/8460), [8461](/headings/8461), [8464](/headings/8464) or [8465](/headings/8465) is to be classified in heading [8456](/headings/8456).\r\n\r\n4. Heading [8457](/headings/8457) applies only to machine tools for working metal, other than lathes (including turning centres), which can carry out different types of machining operations either:\r\n\r\n    a. by automatic tool change from a magazine or the like in conformity with a machining programme (machining centres),\r\n    \r\n    b. by the automatic use, simultaneously or sequentially, of different unit heads working on a fixed position workpiece (unit construction machines, single station); or\r\n    \r\n    c. by the automatic transfer of the workpiece to different unit heads (multi-station transfer machines).\r\n\r\n5. the purposes of heading [8462](/headings/8462), a “slitting line” for flat products is a processing line composed of an uncoiler, a coil flattener, a slitter and a recoiler. A “cut-to-length line” for flat products is a processing line composed of an uncoiler, a coil flattener, and a shear.\r\n\r\n6. (A) For the purposes of heading [8471](/headings/8471), the expression 'automatic data-processing machines' means machines, capable of\r\n\r\n    (1) storing the processing program or programs and at least the data immediately necessary for the execution of the program;\r\n    \r\n    (2) being freely programmed in accordance with the requirements of the user;\r\n    \r\n    (3) performing arithmetical computations specified by the user; and\r\n    \r\n    (4) executing, without human intervention, a processing program which requires them to modify their execution, by logical decision during the processing run.\r\n    \r\n    (B) Automatic data-processing machines may be in the form of systems consisting of a variable number of separate units.\r\n    \r\n    (C) Subject to paragraphs (D) and (E) below, a unit is to be regarded as being a part of an automatic data processing system if it meets all the following conditions:\r\n    \r\n    (1) it is of a kind solely or principally used in an automatic data-processing system;\r\n    \r\n    (2) it is connectable to the central processing unit either directly or through one or more other units; and\r\n    \r\n    (3) it is able to accept or deliver data in a form (codes or signals) which can be used by the system.\r\n    \r\n    Separately presented units of an automatic data-processing machine are to be classified in heading [8471](/headings/8471).\r\n    \r\n    However keyboards, X-Y coordinate input devices and disk storage units which satisfy the conditions of paragraphs (C)(2) and (C)(3) above, are in all cases to be classified as units of heading [8471](/headings/8471).\r\n    \r\n    (D) Heading [8471](/headings/8471) does not cover the following when presented separately, even if they meet all of the conditions set forth in note 6(C) above:\r\n    \r\n    (1) printers, copying machines, facsimile machines, whether or not combined;\r\n    \r\n    (2) apparatus for the transmission or reception of voice, images or other data, including apparatus for\r\n    communication in a wired or wireless network (such as a local or wide area network);\r\n    \r\n    (3) loudspeakers and microphones;\r\n    \r\n    (4) television cameras, digital cameras and video camera recorders;\r\n    \r\n    (5) monitors and projectors, not incorporating television reception apparatus.\r\n    \r\n    (E) Machines incorporating or working in conjunction with an automatic data-processing machine and performing a specific function other than data processing are to be classified in the headings appropriate to their respective functions or, failing that, in residual headings.\r\n\r\n7. Heading [8482](/headings/8482) applies, inter alia, to polished steel balls, the maximum and minimum diameters of which do not differ from the nominal diameter by more than 1% or by more than 0.05 mm, whichever is less.\r\n\r\n    Other steel balls are to be classified in heading [7326](/headings/7326).\r\n\r\n8. A machine which is used for more than one purpose is, for the purposes of classification, to be treated as if its principal purpose were its sole purpose.\r\n\r\n    Subject to note 2 to this chapter and note 3 to Section XVI, a machine the principal purpose of which is not described in any heading or for which no one purpose is the principal purpose is, unless the context otherwise requires, to be classified in heading [8479](/headings/8479). Heading [8479](/headings/8479) also covers machines for making rope or cable (for example, stranding, twisting or cabling machines) from metal wire, textile yarn or any other material or from a combination of such materials.\r\n\r\n9.  For the purposes of heading [8470](/headings/8470), the term 'pocket-size' applies only to machines the dimensions of which do not exceed 170 mm x 100 mm x 45 mm.\r\n\r\n10. For the purposes of heading [8485](/headings/8485), the expression “additive manufacturing” (also referred to as 3D printing) means the formation of physical objects, based on a digital model, by the successive addition and layering, and consolidation and solidification, of material (for example, metal, plastics or ceramics). \r\n\r\n    Subject to Note 1 to Section XVI and Note 1 to Chapter [84](/chapters/84), machines answering to the description in heading [8485](/headings/8485) are to be classified in that heading and in no other heading of the Nomenclature. \r\n\r\n\r\n11. (A) Notes 12(a) and (b) to Chapter [85](/chapters/85) also apply with respect to the expressions 'semiconductor devices' and 'electronic integrated circuits', respectively, as used in this note and in heading [8486](/headings/8486). However, for the purposes of this note and of heading [8486](/headings/8486), the expression 'semiconductor devices' also covers photosensitive semiconductor devices and light emitting diodes.\r\n\r\n    (B) For the purposes of this note and of heading [8486](/headings/8486), the expression 'manufacture of flat panel displays' covers the fabrication of substrates into a flat panel. It does not cover the manufacture of glass or the assembly of printed circuit boards or other electronic components onto the flat panel. The expression 'flat panel display' does not cover cathode-ray tube technology.\r\n    \r\n    (C) Heading [8486](/headings/8486) also includes machines and apparatus solely or principally of a kind used for:\r\n    \r\n    (1) the manufacture or repair of masks and reticles;\r\n    \r\n    (2) assembling semiconductor devices or electronic integrated circuits; and\r\n    \r\n    (3) lifting, handling, loading or unloading of boules, wafers, semiconductor devices, electronic integrated circuits and flat panel displays.\r\n    \r\n    (D) Subject to note 1 to Section XVI and note 1 to Chapter [84](/chapters/84), machines and apparatus answering to the description in heading [8486](/headings/8486) are to be classified in that heading and in no other heading of the nomenclature.\r\n\r\n### Subheading notes\r\n\r\n1. For the purposes of subheading [8465 20](/commodities/8465200000), the term “machining centres” applies only to machine-tools for working wood, cork, bone, hard rubber, hard plastics or similar hard materials, which can carry out different types of machining operations by automatic tool change from a magazine or the like in conformity with a machining programme.\r\n\r\n2. For the purposes of subheading [8471 49](/commodities/8471490000), the term ‘systems’ means automatic data-processing machines whose units satisfy the conditions laid down in note 6(C) to Chapter [84](/chapters/84) and which comprise at least a central processing unit, one input unit (for example, a keyboard or a scanner), and one output unit (for example, a visual display unit or a printer).\r\n\r\n3. For the purposes of subheading [8481 20](/subheadings/8481200000-80), the expression “valves for oleohydraulic or pneumatic transmissions” means valves which are used specifically in the transmission of “fluid power” in a hydraulic or pneumatic system, where the energy source is supplied in the form of pressurised fluids (liquid or gas).\r\n\r\n    These valves may be of any type (for example, pressure-reducing type, check type). Subheading [8481 20](/subheadings/8481200000-80) takes precedence over all other subheadings of heading [8481](/headings/8481).\r\n\r\n4. Subheading [8482 40](/commodities/8482400000) applies only to bearings with cylindrical rollers of a uniform diameter not exceeding 5 mm and having a length which is at least three times the diameter. The ends of the rollers may be rounded.\r\n\r\n### Additional chapter notes\r\n\r\n1. For the purposes of subheadings [8407 10](/subheadings/8407100000-80) and [8409 10](/subheadings/8409100000-80), the expression 'aircraft engines' shall apply only to engines designed for fitting with an airscrew or rotor.\r\n\r\n2. Code [8471 70 30](/commodities/8471703000) shall also apply to CD-ROM drives, being storage units for automatic data processing machines, which consist of drive units designed for retrieving the signals from CD-ROMs, audio CDs and photo CDs and equipped with a jack for earphones, a volume-control button or a start/stop button.\r\n\r\n3. Code [8472 90 80](/commodities/8472908000) includes apparatus consisting of a bank note validator and cash boxes (so called ‘note float unit’). The bank note validator uses optical scanning technology to check the authenticity of bank notes according to predefined specifications. In addition to checking the authenticity of bank notes, it also carries out other functions such as sorting and distributing bank notes between different storage boxes and dispensing bank notes.\r\n",
+        "validity_start_date": "1971-12-31T00:00:00.000Z",
+        "validity_end_date": null,
+        "forum_url": null
+      },
+      "relationships": {
+        "guides": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": "TN207",
+      "type": "footnote",
+      "attributes": {
+        "code": "TN207",
+        "description": "The Democratic People’s Republic of Korea (Sanctions) (EU Exit) Regulations 2019 impose trade restrictions on certain goods, technology and services. Please refer to sanctions <a href=\"https://www.gov.uk/government/publications/democratic-peoples-republic-of-korea-sanctions-guidance\">guidance</a>. You may need a <a href=\"https://www.gov.uk/guidance/how-to-apply-for-a-trade-sanctions-licence\">licence</a> from the Department for Business and Trade.",
+        "formatted_description": "The Democratic People’s Republic of Korea (Sanctions) (EU Exit) Regulations 2019 impose trade restrictions on certain goods, technology and services. Please refer to sanctions <a href=\"https://www.gov.uk/government/publications/democratic-peoples-republic-of-korea-sanctions-guidance\">guidance</a>. You may need a <a href=\"https://www.gov.uk/guidance/how-to-apply-for-a-trade-sanctions-licence\">licence</a> from the Department for Business and Trade."
+      }
+    },
+    {
+      "id": "TN211",
+      "type": "footnote",
+      "attributes": {
+        "code": "TN211",
+        "description": "The Russia (Sanctions) (EU Exit) Regulations 2019 impose trade restrictions on certain goods, technology and services. Some restrictions include trade involving non-government controlled Ukrainian territory. Please refer to sanctions <a href=\"https://www.gov.uk/government/publications/russia-sanctions-guidance\">guidance</a>. You may need a <a href=\"https://www.gov.uk/guidance/how-to-apply-for-a-trade-sanctions-licence\">licence</a> from the Department for Business and Trade.",
+        "formatted_description": "The Russia (Sanctions) (EU Exit) Regulations 2019 impose trade restrictions on certain goods, technology and services. Some restrictions include trade involving non-government controlled Ukrainian territory. Please refer to sanctions <a href=\"https://www.gov.uk/government/publications/russia-sanctions-guidance\">guidance</a>. You may need a <a href=\"https://www.gov.uk/guidance/how-to-apply-for-a-trade-sanctions-licence\">licence</a> from the Department for Business and Trade."
+      }
+    },
+    {
+      "id": "TN701",
+      "type": "footnote",
+      "attributes": {
+        "code": "TN701",
+        "description": "According to the Council Regulation (EU) No 692/2014 (OJ L183, p. 9), as retained in UK Law, it shall be prohibited to import into European Union goods originating in Crimea or Sevastopol.<br>The prohibition shall not apply in respect of: <br>(a) the execution until 26 September 2014, of trade contracts concluded before 25 June 2014, or of ancillary contracts necessary for the execution of such contracts, provided that the natural or legal persons, entity or body seeking to perform the contract have notified, at least 10 working days in advance, the activity or transaction to the competent authority of the Member State in which they are established. <br>(b) goods originating in Crimea or Sevastopol which have been made available to the Ukrainian authorities for examination, for which compliance with the conditions conferring entitlement to preferential origin has been verified and for which a certificate of origin has been issued in accordance with Regulation (EU) No 978/2012 and Regulation (EU) No 374/2014, as retained in UK Law, or in accordance with the EU-Ukraine Association Agreement",
+        "formatted_description": "According to the Council Regulation (EU) No 692/2014 (OJ L183, p. 9), as retained in UK Law, it shall be prohibited to import into European Union goods originating in Crimea or Sevastopol.<br>The prohibition shall not apply in respect of: <br>(a) the execution until 26 September 2014, of trade contracts concluded before 25 June 2014, or of ancillary contracts necessary for the execution of such contracts, provided that the natural or legal persons, entity or body seeking to perform the contract have notified, at least 10 working days in advance, the activity or transaction to the competent authority of the Member State in which they are established. <br>(b) goods originating in Crimea or Sevastopol which have been made available to the Ukrainian authorities for examination, for which compliance with the conditions conferring entitlement to preferential origin has been verified and for which a certificate of origin has been issued in accordance with Regulation (EU) No 978/2012 and Regulation (EU) No 374/2014, as retained in UK Law, or in accordance with the EU-Ukraine Association Agreement"
+      }
+    },
+    {
+      "id": "TN702",
+      "type": "footnote",
+      "attributes": {
+        "code": "TN702",
+        "description": "According to the Council Regulation (EU) No 1351/2014 (OJ L365, p. 46), the export of goods and technologies suited for use in the sectors of transport; telecommunications; energy; prospection, exploatation and production of oil, gas and mineral resources is prohibited:<br>(a) to any natural or legal person, entity or body in Crimea or Sevastopol, or<br>(b) for use in Crimea or Sevastopol.<br>The prohibitions shall be without prejudice to the execution until 21 March 2015 of an obligation arising from a contract concluded before 20 December 2014, or by ancillary contracts necessary for the execution of such contracts, provided that the competent authority has been informed at least five working days in advance.<br>When related to the use in Crimea or Sevastopol, the prohibitions do not apply where there are no reasonable grounds to determine that the goods and technology or the services are to be used in Crimea or Sevastopol.",
+        "formatted_description": "According to the Council Regulation (EU) No 1351/2014 (OJ L365, p. 46), the export of goods and technologies suited for use in the sectors of transport; telecommunications; energy; prospection, exploatation and production of oil, gas and mineral resources is prohibited:<br>(a) to any natural or legal person, entity or body in Crimea or Sevastopol, or<br>(b) for use in Crimea or Sevastopol.<br>The prohibitions shall be without prejudice to the execution until 21 March 2015 of an obligation arising from a contract concluded before 20 December 2014, or by ancillary contracts necessary for the execution of such contracts, provided that the competent authority has been informed at least five working days in advance.<br>When related to the use in Crimea or Sevastopol, the prohibitions do not apply where there are no reasonable grounds to determine that the goods and technology or the services are to be used in Crimea or Sevastopol."
+      }
+    },
+    {
+      "id": "-1012545406-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "20.00 %",
+        "formatted_base": "<span>20.00</span> %",
+        "verbose_duty": "20.00%"
+      }
+    },
+    {
+      "id": "305",
+      "type": "measure_type",
+      "attributes": {
+        "description": "Value added tax",
+        "measure_type_series_id": "P",
+        "measure_component_applicable_code": 0,
+        "order_number_capture_code": 2,
+        "trade_movement_code": 0,
+        "validity_end_date": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "id": "305",
+        "measure_type_series_description": "VAT"
+      }
+    },
+    {
+      "id": "-1012545406",
+      "type": "measure",
+      "attributes": {
+        "id": -1012545406,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012545406-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "48084",
+      "type": "commodity",
+      "attributes": {
+        "description": "Centrifuges, including centrifugal dryers",
+        "number_indents": 1,
+        "goods_nomenclature_item_id": "8421110000",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 48084,
+        "formatted_description": "Centrifuges, including centrifugal dryers",
+        "description_plain": "Centrifuges, including centrifugal dryers",
+        "parent_sid": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010492-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "103",
+      "type": "measure_type",
+      "attributes": {
+        "description": "Third country duty",
+        "measure_type_series_id": "C",
+        "measure_component_applicable_code": 1,
+        "order_number_capture_code": 2,
+        "trade_movement_code": 0,
+        "validity_end_date": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "id": "103",
+        "measure_type_series_description": "Applicable duty"
+      }
+    },
+    {
+      "id": "20010492",
+      "type": "measure",
+      "attributes": {
+        "id": 20010492,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010492-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "48085",
+      "type": "commodity",
+      "attributes": {
+        "description": "Cream separators",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421110000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48085,
+        "formatted_description": "Cream separators",
+        "description_plain": "Cream separators",
+        "parent_sid": 48084,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010492",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010493-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010493",
+      "type": "measure",
+      "attributes": {
+        "id": 20010493,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010493-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "20276405-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "p/st",
+        "formatted_base": "<abbr title='Number of items'>p/st</abbr>",
+        "verbose_duty": "items (p/st)"
+      }
+    },
+    {
+      "id": "109",
+      "type": "measure_type",
+      "attributes": {
+        "description": "Supplementary unit",
+        "measure_type_series_id": "O",
+        "measure_component_applicable_code": 1,
+        "order_number_capture_code": 2,
+        "trade_movement_code": 2,
+        "validity_end_date": null,
+        "validity_start_date": "2008-01-01T00:00:00.000Z",
+        "id": "109",
+        "measure_type_series_description": "Supplementary unit"
+      }
+    },
+    {
+      "id": "20276405",
+      "type": "measure",
+      "attributes": {
+        "id": 20276405,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20276405-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "109",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "48086",
+      "type": "commodity",
+      "attributes": {
+        "description": "Clothes dryers",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421120000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48086,
+        "formatted_description": "Clothes dryers",
+        "description_plain": "Clothes dryers",
+        "parent_sid": 48084,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010493",
+              "type": "measure"
+            },
+            {
+              "id": "20276405",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48087",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421190000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48087,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48084,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010494-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010494",
+      "type": "measure",
+      "attributes": {
+        "id": 20010494,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010494-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "83262",
+      "type": "commodity",
+      "attributes": {
+        "description": "Centrifuges of a kind used in laboratories",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421192000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83262,
+        "formatted_description": "Centrifuges of a kind used in laboratories",
+        "description_plain": "Centrifuges of a kind used in laboratories",
+        "parent_sid": 48087,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010494",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010495-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010495",
+      "type": "measure",
+      "attributes": {
+        "id": 20010495,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010495-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "86144",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421197000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 86144,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48087,
+        "validity_start_date": "2007-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010495",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48092",
+      "type": "commodity",
+      "attributes": {
+        "description": "Filtering or purifying machinery and apparatus for liquids",
+        "number_indents": 1,
+        "goods_nomenclature_item_id": "8421210000",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 48092,
+        "formatted_description": "Filtering or purifying machinery and apparatus for liquids",
+        "description_plain": "Filtering or purifying machinery and apparatus for liquids",
+        "parent_sid": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48093",
+      "type": "commodity",
+      "attributes": {
+        "description": "For filtering or purifying water",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421210000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48093,
+        "formatted_description": "For filtering or purifying water",
+        "description_plain": "For filtering or purifying water",
+        "parent_sid": 48092,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141090-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141090",
+      "type": "measure",
+      "attributes": {
+        "id": 20141090,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141090-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980964-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1009206007",
+      "type": "additional_code",
+      "attributes": {
+        "code": "VATZ",
+        "description": "VAT zero rate",
+        "formatted_description": "VAT zero rate"
+      }
+    },
+    {
+      "id": "-1012980964",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980964,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980964-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "83245",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421210010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83245,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 48093,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141090",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980964",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010498-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010498",
+      "type": "measure",
+      "attributes": {
+        "id": 20010498,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010498-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "83254",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421210090",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83254,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48093,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010498",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010499-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010499",
+      "type": "measure",
+      "attributes": {
+        "id": 20010499,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010499-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "48096",
+      "type": "commodity",
+      "attributes": {
+        "description": "For filtering or purifying beverages other than water",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421220000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48096,
+        "formatted_description": "For filtering or purifying beverages other than water",
+        "description_plain": "For filtering or purifying beverages other than water",
+        "parent_sid": 48092,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010499",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48097",
+      "type": "commodity",
+      "attributes": {
+        "description": "Oil or petrol filters for internal combustion engines",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421230000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48097,
+        "formatted_description": "Oil or petrol filters for internal combustion engines",
+        "description_plain": "Oil or petrol filters for internal combustion engines",
+        "parent_sid": 48092,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141091-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141091",
+      "type": "measure",
+      "attributes": {
+        "id": 20141091,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141091-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980967-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980967",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980967,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980967-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "83246",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421230010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83246,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 48097,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141091",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980967",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010501-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010501",
+      "type": "measure",
+      "attributes": {
+        "id": 20010501,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010501-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "83255",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421230090",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83255,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48097,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010501",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48100",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421290000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48100,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48092,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010502-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010502",
+      "type": "measure",
+      "attributes": {
+        "id": 20010502,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010502-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101755",
+      "type": "commodity",
+      "attributes": {
+        "description": "Made of fluoropolymers and with filter or purifier membrane thickness not exceeding 140 microns",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421292000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101755,
+        "formatted_description": "Made of fluoropolymers and with filter or purifier membrane thickness not exceeding 140 microns",
+        "description_plain": "Made of fluoropolymers and with filter or purifier membrane thickness not exceeding 140 microns",
+        "parent_sid": 48100,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010502",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101758",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421298000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101758,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48100,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141092-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141092",
+      "type": "measure",
+      "attributes": {
+        "id": 20141092,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141092-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980970-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980970",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980970,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980970-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "101760",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421298010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101760,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 101758,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141092",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980970",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010504-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010504",
+      "type": "measure",
+      "attributes": {
+        "id": 20010504,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010504-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101762",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421298090",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101762,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101758,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010504",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48103",
+      "type": "commodity",
+      "attributes": {
+        "description": "Filtering or purifying machinery and apparatus for gases",
+        "number_indents": 1,
+        "goods_nomenclature_item_id": "8421310000",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 48103,
+        "formatted_description": "Filtering or purifying machinery and apparatus for gases",
+        "description_plain": "Filtering or purifying machinery and apparatus for gases",
+        "parent_sid": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48104",
+      "type": "commodity",
+      "attributes": {
+        "description": "Intake air filters for internal combustion engines",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421310000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48104,
+        "formatted_description": "Intake air filters for internal combustion engines",
+        "description_plain": "Intake air filters for internal combustion engines",
+        "parent_sid": 48103,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141093-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141093",
+      "type": "measure",
+      "attributes": {
+        "id": 20141093,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141093-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980973-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980973",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980973,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980973-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "83248",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421310010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83248,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 48104,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141093",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980973",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010506-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010506",
+      "type": "measure",
+      "attributes": {
+        "id": 20010506,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010506-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "83257",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421310090",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 83257,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48104,
+        "validity_start_date": "2006-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010506",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20157397-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20157397",
+      "type": "measure",
+      "attributes": {
+        "id": 20157397,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20157397-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "106957",
+      "type": "commodity",
+      "attributes": {
+        "description": "Catalytic converters or particulate filters, whether or not combined, for purifying or filtering exhaust gases from internal combustion engines",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421320000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 106957,
+        "formatted_description": "Catalytic converters or particulate filters, whether or not combined, for purifying or filtering exhaust gases from internal combustion engines",
+        "description_plain": "Catalytic converters or particulate filters, whether or not combined, for purifying or filtering exhaust gases from internal combustion engines",
+        "parent_sid": 48103,
+        "validity_start_date": "2022-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20157397",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "-1012984819-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012984819",
+      "type": "measure",
+      "attributes": {
+        "id": -1012984819,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012984819-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "110479",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421320010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 110479,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 106957,
+        "validity_start_date": "2026-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20157397",
+              "type": "measure"
+            },
+            {
+              "id": "-1012984819",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "110480",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421320090",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 110480,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 106957,
+        "validity_start_date": "2026-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20157397",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48107",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421390000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48107,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48103,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010507-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010507",
+      "type": "measure",
+      "attributes": {
+        "id": 20010507,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010507-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101767",
+      "type": "commodity",
+      "attributes": {
+        "description": "With stainless steel housing, and with inlet and outlet tube bores with inside diameters not exceeding 1,3 cm",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421391500",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101767,
+        "formatted_description": "With stainless steel housing, and with inlet and outlet tube bores with inside diameters not exceeding 1.3 cm",
+        "description_plain": "With stainless steel housing, and with inlet and outlet tube bores with inside diameters not exceeding 1,3 cm",
+        "parent_sid": 48107,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010507",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101768",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421392500",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 101768,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48107,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101769",
+      "type": "commodity",
+      "attributes": {
+        "description": "Machinery and apparatus for filtering or purifying air",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421392500",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101769,
+        "formatted_description": "Machinery and apparatus for filtering or purifying air",
+        "description_plain": "Machinery and apparatus for filtering or purifying air",
+        "parent_sid": 101768,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141094-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141094",
+      "type": "measure",
+      "attributes": {
+        "id": 20141094,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141094-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980976-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980976",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980976,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980976-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "101770",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 5,
+        "goods_nomenclature_item_id": "8421392510",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101770,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 101769,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141094",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980976",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010509-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010509",
+      "type": "measure",
+      "attributes": {
+        "id": 20010509,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010509-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101771",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 5,
+        "goods_nomenclature_item_id": "8421392590",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101771,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101769,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010509",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101772",
+      "type": "commodity",
+      "attributes": {
+        "description": "Machinery and apparatus for filtering or purifying other gases",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421393500",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 101772,
+        "formatted_description": "Machinery and apparatus for filtering or purifying other gases",
+        "description_plain": "Machinery and apparatus for filtering or purifying other gases",
+        "parent_sid": 101768,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101773",
+      "type": "commodity",
+      "attributes": {
+        "description": "By a catalytic process",
+        "number_indents": 5,
+        "goods_nomenclature_item_id": "8421393500",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101773,
+        "formatted_description": "By a catalytic process",
+        "description_plain": "By a catalytic process",
+        "parent_sid": 101772,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141095-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141095",
+      "type": "measure",
+      "attributes": {
+        "id": 20141095,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141095-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980979-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980979",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980979,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980979-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "101774",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 6,
+        "goods_nomenclature_item_id": "8421393510",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101774,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 101773,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141095",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980979",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010511-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010511",
+      "type": "measure",
+      "attributes": {
+        "id": 20010511,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010511-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101775",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 6,
+        "goods_nomenclature_item_id": "8421393590",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101775,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101773,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010511",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101776",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 5,
+        "goods_nomenclature_item_id": "8421398500",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101776,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101772,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20141096-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20141096",
+      "type": "measure",
+      "attributes": {
+        "id": 20141096,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20141096-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "-1012980982-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012980982",
+      "type": "measure",
+      "attributes": {
+        "id": -1012980982,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012980982-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "101777",
+      "type": "commodity",
+      "attributes": {
+        "description": "For use in civil aircraft",
+        "number_indents": 6,
+        "goods_nomenclature_item_id": "8421398510",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101777,
+        "formatted_description": "For use in civil aircraft",
+        "description_plain": "For use in civil aircraft",
+        "parent_sid": 101776,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20141096",
+              "type": "measure"
+            },
+            {
+              "id": "-1012980982",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010513-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010513",
+      "type": "measure",
+      "attributes": {
+        "id": 20010513,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010513-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101778",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 6,
+        "goods_nomenclature_item_id": "8421398590",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101778,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101776,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010513",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48117",
+      "type": "commodity",
+      "attributes": {
+        "description": "Parts",
+        "number_indents": 1,
+        "goods_nomenclature_item_id": "8421910000",
+        "leaf": false,
+        "producline_suffix": "10",
+        "goods_nomenclature_sid": 48117,
+        "formatted_description": "Parts",
+        "description_plain": "Parts",
+        "parent_sid": null,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010514-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010514",
+      "type": "measure",
+      "attributes": {
+        "id": 20010514,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010514-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "48118",
+      "type": "commodity",
+      "attributes": {
+        "description": "Of centrifuges, including centrifugal dryers",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421910000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48118,
+        "formatted_description": "Of centrifuges, including centrifugal dryers",
+        "description_plain": "Of centrifuges, including centrifugal dryers",
+        "parent_sid": 48117,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010514",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "48119",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 2,
+        "goods_nomenclature_item_id": "8421990000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 48119,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48117,
+        "validity_start_date": "1972-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010515-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010515",
+      "type": "measure",
+      "attributes": {
+        "id": 20010515,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010515-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101779",
+      "type": "commodity",
+      "attributes": {
+        "description": "Parts of machinery and apparatus of subheadings 8421 29 20 or 8421 39 15",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421991000",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101779,
+        "formatted_description": "Parts of machinery and apparatus of subheadings 8421 29 20 or 8421 39 15",
+        "description_plain": "Parts of machinery and apparatus of subheadings 8421 29 20 or 8421 39 15",
+        "parent_sid": 48119,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010515",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20010516-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "20010516",
+      "type": "measure",
+      "attributes": {
+        "id": 20010516,
+        "vat": false
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "20010516-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "103",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": "101780",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 3,
+        "goods_nomenclature_item_id": "8421999000",
+        "leaf": false,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101780,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 48119,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": false
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010516",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "-1012984823-duty_expression",
+      "type": "duty_expression",
+      "attributes": {
+        "base": "0.00 %",
+        "formatted_base": "<span>0.00</span> %",
+        "verbose_duty": "0.00%"
+      }
+    },
+    {
+      "id": "-1012984823",
+      "type": "measure",
+      "attributes": {
+        "id": -1012984823,
+        "vat": true
+      },
+      "relationships": {
+        "duty_expression": {
+          "data": {
+            "id": "-1012984823-duty_expression",
+            "type": "duty_expression"
+          }
+        },
+        "measure_type": {
+          "data": {
+            "id": "305",
+            "type": "measure_type"
+          }
+        },
+        "additional_code": {
+          "data": {
+            "id": "-1009206007",
+            "type": "additional_code"
+          }
+        }
+      }
+    },
+    {
+      "id": "101782",
+      "type": "commodity",
+      "attributes": {
+        "description": "Of filtering or purification machinery and apparatus for liquids or gases, for use in certain types of aircrafts",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421999010",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101782,
+        "formatted_description": "Of filtering or purification machinery and apparatus for liquids or gases, for use in certain types of aircrafts",
+        "description_plain": "Of filtering or purification machinery and apparatus for liquids or gases, for use in certain types of aircrafts",
+        "parent_sid": 101780,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010516",
+              "type": "measure"
+            },
+            {
+              "id": "-1012984823",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "102779",
+      "type": "commodity",
+      "attributes": {
+        "description": "Parts of equipment for the purification of water by reverse osmosis, consisting essentially of plastic-based membranes, supported internally by woven or non-woven textile materials which are wound round a perforated tube, and enclosed in a cylindrical plastic casing of a wall-thickness of not more than 4 mm, whether or not housed in a cylinder of a wall-thickness of 5 mm or more",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421999092",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 102779,
+        "formatted_description": "Parts of equipment for the purification of water by reverse osmosis, consisting essentially of plastic-based membranes, supported internally by woven or non-woven textile materials which are wound round a perforated tube, and enclosed in a cylindrical plastic casing of a wall-thickness of not more than 4 mm, whether or not housed in a cylinder of a wall-thickness of 5 mm or more",
+        "description_plain": "Parts of equipment for the purification of water by reverse osmosis, consisting essentially of plastic-based membranes, supported internally by woven or non-woven textile materials which are wound round a perforated tube, and enclosed in a cylindrical plastic casing of a wall-thickness of not more than 4 mm, whether or not housed in a cylinder of a wall-thickness of 5 mm or more",
+        "parent_sid": 101780,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010516",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "101784",
+      "type": "commodity",
+      "attributes": {
+        "description": "Other",
+        "number_indents": 4,
+        "goods_nomenclature_item_id": "8421999099",
+        "leaf": true,
+        "producline_suffix": "80",
+        "goods_nomenclature_sid": 101784,
+        "formatted_description": "Other",
+        "description_plain": "Other",
+        "parent_sid": 101780,
+        "validity_start_date": "2017-01-01T00:00:00.000Z",
+        "validity_end_date": null,
+        "declarable": true
+      },
+      "relationships": {
+        "overview_measures": {
+          "data": [
+            {
+              "id": "20010516",
+              "type": "measure"
+            },
+            {
+              "id": "-1012545406",
+              "type": "measure"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
