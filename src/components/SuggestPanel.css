@@ -1,0 +1,33 @@
+/* Suggest panel styles; imported by SuggestPanel.tsx, so builds without the panel omit them. */
+.suggest-advisory {
+  font-size: 13px;
+  color: var(--amber);
+  background: var(--amber-wash);
+  border-left: 3px solid var(--amber);
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+.suggest-advisory.strong {
+  font-weight: 600;
+  margin-top: 18px;
+}
+.suggest-review ul {
+  margin: 10px 0 0 18px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.suggest-error {
+  margin-top: 14px;
+}
+.suggest-codes .child:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.suggest blockquote {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--ink-soft);
+  border-left: 3px solid var(--marine);
+  padding: 6px 12px;
+  margin-bottom: 8px;
+}

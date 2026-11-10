@@ -3,6 +3,7 @@ import { lookupCode } from './api/lookup';
 import type { LookupResult } from './domain/results';
 import { ResultRow } from './components/ResultRow';
 import { Detail } from './components/Detail';
+import { SuggestPanel } from './components/SuggestPanel';
 import { buildSummaryCsv, buildDetailCsv } from './export/csv';
 import logo from './assets/Tariff.png';
 
@@ -99,6 +100,14 @@ function App() {
     []
   );
 
+  /** Show the existing lookup for a code picked from the suggest panel. */
+  const showSuggested = useCallback((result: LookupResult) => {
+    abortRef.current?.abort();
+    setRunning(false);
+    setResults([result]);
+    setSelected(0);
+  }, []);
+
   const move = useCallback(
     (delta: number) => {
       setSelected((current) => {
@@ -154,6 +163,12 @@ function App() {
       </header>
 
       <main className="shell">
+        {/* Off unless the build sets VITE_ENABLE_SUGGEST=true (local use only). Kept inline so
+            a build without the flag folds it to false and drops the panel's code. */}
+        {import.meta.env.VITE_ENABLE_SUGGEST === 'true' && (
+          <SuggestPanel onLookup={showSuggested} />
+        )}
+
         <div className="query">
           <label htmlFor="codes" className="eyebrow">
             Commodity codes
