@@ -126,3 +126,27 @@ Opens at `localhost:5173`.
 | `node scripts/fetch-fixtures.mjs` | Refreshes test fixtures from the live API |
 
 Requires Node 20 or later.
+
+# Suggest codes from a description (local only)
+
+An optional panel suggests commodity codes from a free-text product description, using the
+[hs-rag-classifier](https://github.com/SubspaceSignals/hs-rag-classifier) service running on your
+own machine. It is **off by default**: the deployed site and normal builds do not include it.
+Suggestions are advisory only, not a legal ruling.
+
+To try it:
+
+1. Start the hs-rag-classifier stack (see that repository's README). Its API listens on
+   `127.0.0.1:8000` only.
+2. Start this app's development server with the flag set:
+
+   ```
+   VITE_ENABLE_SUGGEST=true npm run dev
+   ```
+
+3. Open `localhost:5173`, describe the goods in the suggest panel and pick a suggested code to see
+   its classification, duty and controls through the existing lookup.
+
+The development server proxies `/api` to `http://127.0.0.1:8000` (`vite.config.ts`), so the
+browser only talks to its own origin and the service needs no CORS settings. A production build
+made without the flag contains none of the panel's code.
